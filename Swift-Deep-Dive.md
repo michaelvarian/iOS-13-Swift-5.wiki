@@ -6,6 +6,7 @@
 * Storing an Array into Variable
 var name = [Angel, Brian, Charlie]
 ** Accessing the array can be done by name[x]
+
 ### Commenting
 * // This is a single line comment
 * /* This is a multiple
