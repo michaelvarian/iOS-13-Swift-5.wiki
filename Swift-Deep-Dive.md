@@ -1,5 +1,11 @@
 ### Array
+* Accessing items from an Array [Angel, Brian, Charlie] [x]
+** x represent the number of the data you want to access.
+*** Remember that array begins with 0 not 1
 
+* Storing an Array into Variable
+var name = [Angel, Brian, Charlie]
+** Accessing the array can be done by name[x]
 ### Commenting
 * // This is a single line comment
 * /* This is a multiple
@@ -17,5 +23,3 @@ line comment*/
 
 ### String Interpolation
 * print("Text \(2+3) Text")
-
-### Variable
