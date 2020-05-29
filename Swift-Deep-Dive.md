@@ -13,6 +13,22 @@ var name = [Angel, Brian, Charlie]
 line comment*/
 * Use Cmd + / to automatically create a comment 
 
+### Connecting Multiple button to one @IBAction
+* Using tag
+
+### Functions with input
+* Input sometimes called as parameter.
+<br />Example: 
+<br />`func getMilk(bottles: Int){`
+<br />`    var cost = bottles * 1.5`
+<br />`}`
+
+* Calling the function
+<br />Example: 
+<br />`getMilk(bottles: 2)`
+<br />bottles = parameter
+<br />2 = argument
+
 ### Naming Conventions
 * camelCase
 * kebab-case
@@ -24,3 +40,12 @@ line comment*/
 
 ### String Interpolation
 * print("Text \(2+3) Text")
+
+### 5 step approach to solve any programming problem
+1. Google
+What i want my app to do + which programming language + which resource
+2. Stack Overview
+3. Implement
+4. Docs
+Check Apple Documentation
+5. Customise
