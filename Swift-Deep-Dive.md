@@ -16,6 +16,18 @@ line comment*/
 ### Connecting Multiple button to one @IBAction
 * Using tag
 
+### Dictionary 
+* var dict = ["Brewery" : "a place where beer is made"]
+<br />Brewery = Key, a place where beer is made = value
+* Dictionary can be String : String or String : Int
+<br /> We can set by var dict : [String : Int] = ["Angela" : 1234, "Bill" : 5678]
+
+To Retrieve from the Dictionary
+* dict["Angela"]
+
+To add element to Dictionary
+* dict["Charlie"] = [098]
+
 ### Functions with input
 * Input sometimes called as parameter.
 <br />Example: 
@@ -37,6 +49,11 @@ line comment*/
 ### Print Statement
 * print(Something to Print)
 * Use \() to implement a code in a text.
+
+### Range Operator
+* a...b Closed Range
+* a..<b Half Open Range
+* ...b One Side Range
 
 ### String Interpolation
 * print("Text \(2+3) Text")
