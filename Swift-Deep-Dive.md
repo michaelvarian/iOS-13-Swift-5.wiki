@@ -7,6 +7,9 @@
 <br />var name = [Angel, Brian, Charlie]
 <br />Accessing the array can be done by name[x]
 
+* Array in Array
+<br /> 
+
 ### Commenting
 * // This is a single line comment
 * /* This is a multiple
@@ -57,6 +60,15 @@ To add element to Dictionary
 
 ### String Interpolation
 * print("Text \(2+3) Text")
+
+### Struct
+* create by type struct NameOfStruct { }
+<br /> Example :
+<br /> struct Town {
+<br />       let name = "Angelaland"
+<br />       var citizens = ["Angela", "Jack Bauer"]
+<br />       var resources = ["Grain": 100, "Ore": 42, "Wool": 75]
+<br /> }
 
 ### 5 step approach to solve any programming problem
 1. Google
