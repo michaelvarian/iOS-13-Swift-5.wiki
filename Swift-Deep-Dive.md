@@ -7,9 +7,6 @@
 <br />var name = [Angel, Brian, Charlie]
 <br />Accessing the array can be done by name[x]
 
-* Array in Array
-<br /> 
-
 ### Commenting
 * // This is a single line comment
 * /* This is a multiple
@@ -52,6 +49,17 @@ To add element to Dictionary
 ### Print Statement
 * print(Something to Print)
 * Use \() to implement a code in a text.
+
+### Protocol
+* Defining the Protocol
+<br />`protocol MyProtocol {`
+<br /> `  //Define requirements`
+<br />`}`
+<br />
+
+* Adopting the protocol
+<br />`struct MyStruct: MyProtocol {}`
+<br /> `       MyClass: My Protocol{}`
 
 ### Range Operator
 * a...b Closed Range
