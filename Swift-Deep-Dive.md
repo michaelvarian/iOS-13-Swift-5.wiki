@@ -86,3 +86,9 @@ What i want my app to do + which programming language + which resource
 4. Docs
 Check Apple Documentation
 5. Customise
+
+### Networking
+1. Create a URL
+2. Create a URLSession
+3. Give URLSession a task
+4. Start the task
